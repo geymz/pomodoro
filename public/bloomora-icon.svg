@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Bloomora"><rect x="1" y="1" width="70" height="70" rx="17" fill="#fff0f4"/><g transform="translate(5 5) scale(.86)">
+ <defs>
+  <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8b6cd"/><stop offset=".62" stop-color="#dc86a4"/><stop offset="1" stop-color="#b26386"/></linearGradient>
+  <linearGradient id="lit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f9ccdb"/><stop offset="1" stop-color="#d778a0"/></linearGradient>
+ </defs>
+ <!-- Two loose petals descending through the air. -->
+ <path d="M15 4c8 .5 13 5.4 10 13.2C17.8 16.5 12 12.4 15 4Z" fill="url(#lit)" transform="rotate(-17 20 11)"/>
+ <path d="M48 8c7 1.4 11 6.5 6.5 13.1-6.9-1.7-10.1-6.7-6.5-13.1Z" fill="url(#petal)" transform="rotate(21 51 15)"/>
+ <path d="M58 26c5-.5 8 2 7 6.7-4.8 1.5-8.2-.9-7-6.7Z" fill="#eab0c5"/>
+ <!-- A softly folded lotus with clean, distinct silhouettes. -->
+ <path d="M35.7 53.5C24.7 45.8 24.4 32.8 35.7 21.5c11.5 11.2 11.1 24.3 0 32Z" fill="url(#lit)" stroke="#c27191" stroke-width=".85"/>
+ <path d="M35.8 55.1C18.7 54 10.7 43.4 11.7 30.2c12.6.3 22.8 9.5 24.1 24.9Z" fill="url(#petal)" stroke="#c27191" stroke-width=".85"/>
+ <path d="M36.2 55.1c17.1-1.1 25.1-11.7 24.1-24.9-12.6.3-22.8 9.5-24.1 24.9Z" fill="url(#petal)" stroke="#c27191" stroke-width=".85"/>
+ <path d="M35.9 55.5C21.1 61.8 8.2 54.2 4 43.3c12.1-3.9 24.2 1.2 31.9 12.2Z" fill="#e4a1b6"/>
+ <path d="M36.1 55.5c14.8 6.3 27.7-1.3 31.9-12.2-12.1-3.9-24.2 1.2-31.9 12.2Z" fill="#d58ca7"/>
+ <path d="M36 60c9.6 0 17.4-1.1 22-3.5M36 60c-9.6 0-17.4-1.1-22-3.5" fill="none" stroke="#b46b88" stroke-width="1.8" stroke-linecap="round"/>
+ <path d="M21.5 36.8c3 5 7 9.6 12.2 13.1M50.5 36.8c-3 5-7 9.6-12.2 13.1" fill="none" stroke="#fff3f7" stroke-width="1.1" stroke-linecap="round" opacity=".76"/>
+</g></svg>

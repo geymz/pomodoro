@@ -1,0 +1,18 @@
+
+.garden :global(.reward-garden-info){background:#f9fcf9ec;color:#203b32}
+.garden :global(.reward-garden-info h2){font-size:3rem;color:#203b32;font-weight:850;line-height:1.15}
+.garden :global(.reward-garden-info p){color:#394b45;font-size:1.05rem;line-height:1.55}
+.garden :global(.reward-xp-number){font-size:2.55rem;color:#203b32;font-weight:850}
+.garden :global(.reward-xp-number span){font-size:1.05rem;color:#394b45}
+.garden :global(.reward-meter-top){font-size:.95rem;color:#344940;font-weight:700}
+.garden :global(.reward-meter-top strong){color:#203b32}
+.garden :global(.reward-mini-stats){gap:12px}
+.garden :global(.reward-mini-stats > div){background:#fff;border:1px solid #d9e1db;padding:14px 9px}
+.garden :global(.reward-mini-stats strong){font-size:1.25rem;color:#203b32}
+.garden :global(.reward-mini-stats span){font-size:.86rem;color:#394b45;line-height:1.4}
+.garden :global(.reward-plant-caption strong){font-size:1.8rem;color:#203b32;font-weight:850}
+.garden :global(.reward-plant-caption span){font-size:.85rem;color:#344940;font-weight:800}
+.garden :global(.garden-heading p){font-size:1rem;color:#344940}
+.garden :global(.reward-garden-info .eyebrow){font-size:.8rem;color:#344940}
+.garden :global(.reward-replay){font-size:.95rem;color:#203b32}
+@media(max-width:650px){.garden :global(.reward-garden-info h2){font-size:2.45rem}.garden :global(.reward-mini-stats strong){font-size:1.05rem}.garden :global(.reward-mini-stats span){font-size:.76rem}.garden :global(.reward-meter-top){font-size:.8rem}}

@@ -1,0 +1,67 @@
+
+.panel{padding:28px;border:1px solid #ffffffa0;border-radius:28px;background:#ffffff80;color:#26322e;box-shadow:0 8px 24px #3b454711;min-height:390px;}
+.header{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;margin-bottom:24px;}
+.kicker{font-size:.73rem;font-weight:800;letter-spacing:.12em;color:var(--color-primary);}
+.header h1{font-size:clamp(1.75rem,3vw,2.5rem);font-weight:850;letter-spacing:-.04em;margin:5px 0 6px;color:var(--color-primary);}
+.header p{font-size:.95rem;line-height:1.5;color:#46534d;}
+.status{font-size:.78rem;font-weight:750;padding:8px 13px;border-radius:999px;background:#fff;white-space:nowrap;border:1px solid #d6dfd9;}
+.connected{color:#286747;background:#e9f8ee;}
+.connectBox{max-width:700px;margin:0 auto;background:#ffffffc9;border-radius:23px;border:1px solid #fff;padding:24px 26px;}
+.connectBox h2,.events h2{font-size:1.2rem;font-weight:800;margin:0 0 7px;}
+.connectBox p,.note{font-size:.89rem;line-height:1.6;color:#45554d;}
+.connectBox ol{list-style:decimal;margin:16px 0 21px;padding-left:24px;display:grid;gap:8px;font-size:.91rem;line-height:1.5;}
+.connectBox a,.webLink{color:var(--color-primary);text-decoration:underline;font-weight:750;}
+.connectBox form{display:grid;gap:10px;}
+.connectBox label{font-size:.85rem;font-weight:800;}
+.connectBox input{width:100%;min-width:0;border:1px solid #c3ccc6;background:#fff;color:#26322e;border-radius:12px;min-height:46px;padding:10px 13px;font-size:.9rem;outline:none;}
+.connectBox input:focus{border-color:var(--color-primary);box-shadow:0 0 0 2px var(--color-primary-container);}
+.primary,.secondary{min-height:40px;padding:10px 17px;border-radius:999px;font-size:.83rem;font-weight:800;cursor:pointer;white-space:nowrap;}
+.primary{background:var(--color-primary);color:#fff;border:0;}
+.secondary{background:#fff8;color:var(--color-primary);border:1px solid #bbbdb8;}
+.primary:disabled,.secondary:disabled{opacity:.5;cursor:not-allowed;}
+.security{margin-top:14px!important;font-size:.79rem!important;padding:11px 12px;background:#eaf2eb;border-radius:10px;}
+.alert{padding:13px 15px;margin-bottom:14px;border-radius:12px;border:1px solid #e1b8b8;color:#87413f;background:#fff1ef;font-size:.9rem;font-weight:650;}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 17px;background:#ffffffc0;border-radius:17px;margin-bottom:10px;}
+.toolbar>div:first-child{display:grid;gap:4px;}
+.toolbar small{color:#4b5b51;font-size:.75rem;}
+.controls{display:flex;gap:8px;flex-wrap:wrap;}
+.note{margin:12px 0 20px;}
+.events{display:flex;flex-direction:column;gap:10px;margin:19px 0;}
+.events summary{font-weight:800;cursor:pointer;}
+.event{display:flex;gap:13px;align-items:flex-start;border:1px solid #ffffffb0;border-radius:15px;background:#ffffffb8;padding:13px 16px;}
+.eventIcon{background:var(--color-primary-container);border-radius:11px;flex-shrink:0;width:37px;height:37px;display:grid;place-items:center;color:var(--color-primary);font-size:1.2rem;}
+.event>div{min-width:0;display:grid;gap:4px;}
+.event h3{font-size:.98rem;line-height:1.45;font-weight:780;overflow-wrap:anywhere;}
+.event p{font-size:.8rem;color:#45544b;}
+.event time{font-weight:650;font-size:.82rem;color:var(--color-primary);}
+.empty{background:#ffffff80;padding:23px;border-radius:15px;text-align:center;color:#46544c;font-size:.9rem;}
+.webLink{display:inline-block;font-size:.87rem;margin-top:8px;}
+.preview{padding:11px;border-radius:13px;background:#ffffff75;border:1px solid #fff9;display:grid;gap:7px;color:var(--color-primary);}
+.previewHeader{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:.79rem;font-weight:800;text-align:left;}
+.previewHeader small{font-size:.7rem;font-weight:700;}
+.previewEvent{display:flex;flex-direction:column;gap:2px;text-align:left;border-top:1px solid #fff9;padding-top:6px;}
+.previewEvent span{font-size:.76rem;font-weight:750;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;max-width:100%;}
+.previewEvent small,.preview p{font-size:.69rem;color:#48594f;}
+@media(max-width:650px){.panel{padding:18px;border-radius:21px}.header{flex-direction:column;gap:9px}.connectBox{padding:18px}.toolbar{flex-direction:column;align-items:stretch}.controls{justify-content:flex-start}}
+
+/* Long course titles must wrap within the Focus task card. */
+.preview{width:100%;max-width:100%;min-width:0;grid-template-columns:minmax(0,1fr);overflow:hidden;box-sizing:border-box}
+.previewHeader{width:100%;min-width:0;max-width:100%;gap:6px;flex-wrap:wrap}
+.previewHeader>span{min-width:0;overflow-wrap:anywhere}
+.previewHeader small{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:right}
+.previewEvent{width:100%;max-width:100%;min-width:0;align-items:flex-start;overflow:hidden}
+.previewEvent span{display:block;width:100%;max-width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere;word-break:normal;line-height:1.45;text-overflow:clip;text-align:left}
+.previewEvent small{max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:left}
+
+.previewList{display:grid;gap:7px;max-height:225px;overflow:auto;scrollbar-width:thin;grid-template-columns:minmax(0,1fr);min-width:0}
+.schoolTask{display:grid;grid-template-columns:20px minmax(0,1fr);align-items:start;gap:8px;padding:9px 8px;border-radius:12px;background:#ffffff83;border:1px solid #fff;width:100%;min-width:0;box-sizing:border-box;}
+.schoolTaskSelected{border-color:var(--color-primary);background:#fff9}
+.taskCheck{width:19px;height:19px;min-width:19px;display:grid;place-items:center;border-radius:50%;border:1.6px solid var(--color-primary);color:var(--color-primary);font-weight:900;font-size:12px;line-height:1;margin-top:2px}
+.taskCheck:disabled{opacity:.6}
+.taskDone{background:var(--color-primary);color:#fff}
+.schoolTaskLabel{width:100%;min-width:0;max-width:100%;display:flex;flex-direction:column;gap:4px;text-align:left;cursor:pointer}
+.schoolTaskLabel span{font-weight:750;font-size:.81rem;line-height:1.43;white-space:normal;overflow-wrap:anywhere;word-break:normal;width:100%;color:var(--color-primary)}
+.schoolTaskLabel small{font-size:.72rem;color:#49584e;line-height:1.35;overflow-wrap:anywhere}
+.schoolTaskDone .schoolTaskLabel span,.completedEvent h3{text-decoration:line-through;opacity:.65}
+.schoolTask .schoolTaskLabel:disabled{cursor:default}
+.event .taskCheck{flex-shrink:0;margin-top:3px}
